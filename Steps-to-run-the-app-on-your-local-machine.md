@@ -2,7 +2,7 @@
  git clone https://github.com/Siphesihle1/ai_shopping_system
 cd ai_shopping_system 
 
-# Create and activate a python environment (you need to have python and virtualenv installed):
+## Create and activate a python environment (you need to have python and virtualenv installed):
 
 ## Linux:
 
@@ -13,7 +13,7 @@ source venv/bin/activate
 
 virtualenv venv
 .\venv\bin\activate
-##Add the the following lines to ./.git/info/exclude or .\.git\info\exclude
+## Add the the following lines to ./.git/info/exclude or .\.git\info\exclude
 
 ## Windows:
 
