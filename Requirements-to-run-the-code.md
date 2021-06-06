@@ -1,11 +1,11 @@
 # 1.Clone the repo
 
-'''git clone https://github.com/Siphesihle1/ai_shopping_system
-cd ai_shopping_system'''
+''' git clone https://github.com/Siphesihle1/ai_shopping_system
+cd ai_shopping_system '''
 
-#Create and activate a python environment (you need to have python and virtualenv installed):
+# Create and activate a python environment (you need to have python and virtualenv installed):
 
-##Linux:
+## Linux:
 
 '''virtualenv venv
 source venv/bin/activate'''
